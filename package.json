@@ -1,0 +1,26 @@
+{
+  "name": "playwright-e2e-framework",
+  "version": "1.0.0",
+  "description": "End-to-End UI automation framework for the SauceDemo e-commerce app using Playwright and the Page Object Model.",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "e2e",
+    "qa",
+    "sdet",
+    "testing",
+    "page-object-model"
+  ],
+  "author": "Sparsh Gupta",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
